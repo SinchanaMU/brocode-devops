@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Java Full Stack Developer</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#020b1f,#081a3a);
+  color:#fff;
+  min-height:100vh;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 80px;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:600;
+}
+
+nav a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#cfd8ff;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:#00e5ff;
+}
+
+/* HERO SECTION */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px;
+}
+
+.hero-text{
+  max-width:50%;
+}
+
+.hero-text .intro{
+  color:#00e5ff;
+  margin-bottom:8px;
+}
+
+.hero-text h1{
+  font-size:44px;
+}
+
+.hero-text h2{
+  font-size:36px;
+  color:#9aa7ff;
+  margin:15px 0;
+}
+
+.hero-text p{
+  font-size:15px;
+  line-height:1.6;
+  color:#cbd5ff;
+  margin-bottom:30px;
+}
+
+/* BUTTONS */
+.buttons a{
+  padding:12px 24px;
+  border-radius:6px;
+  text-decoration:none;
+  margin-right:15px;
+  font-size:14px;
+}
+
+.btn-primary{
+  background:#00e5ff;
+  color:#000;
+}
+
+.btn-outline{
+  border:1px solid #00e5ff;
+  color:#00e5ff;
+}
+
+/* SOCIAL ICONS */
+.socials span{
+  margin-right:15px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* PROFILE IMAGE BOX */
+.hero-image{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.glow-box{
+  width:360px;
+  height:360px;
+  padding:6px;
+  border-radius:16px;
+  background:linear-gradient(135deg,#00e5ff,#6c63ff);
+  box-shadow:0 0 40px rgba(0,229,255,0.7);
+  transition:0.4s;
+}
+
+.glow-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.glow-box:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 60px rgba(0,229,255,1);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  header{
+    padding:20px 30px;
+  }
+
+  nav{
+    display:none;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    padding:50px 30px;
+  }
+
+  .hero-text{
+    max-width:100%;
+  }
+
+  .hero-image{
+    margin-top:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Sinchana</div>
+  <nav>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Experience</a>
+    <a href="#">Projects</a>
+    <a href="#">Education</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="intro">Hello, I'm</p>
+    <h1>Sinchana M U</h1>
+    <h2>Java Full Stack<br>Developer</h2>
+
+    <p>
+      Motivated developer with strong knowledge in Core Java,
+      JDBC, Hibernate, Servlet, Spring, Springboot and frontend technologies.
+      Building efficient backend systems and intuitive UI.
+    </p>
+
+    <div class="buttons">
+      <a href="#" class="btn-primary">View Work</a>
+      <a href="#" class="btn-outline">Download Resume</a>
+    </div>
+<br>
+    <div class="socials">
+      <span>✉</span>
+      <span>☎</span>
+      <span>🔗</span>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="glow-box">
+      <img src="profile.jpg.jpeg" alt="Profile Image">
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
